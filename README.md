@@ -80,6 +80,7 @@ Of course it sometimes includes google's official one.
 - [okhttp/mockwebserver](https://github.com/square/okhttp/tree/master/mockwebserver)
 - [WireMock](http://wiremock.org/)
 - [MockServer](http://www.mock-server.com/)
+- [BitDive](https://bitdive.io/) - Zero-code mock generation from real API traffic for Java/Kotlin. Captures runtime behavior and auto-generates mocks for testing.
 
 ## Monkey Test
 
